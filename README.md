@@ -22,20 +22,20 @@
 </p>
 
 <!-- LIVE:START -->
-### 🧩 Puzzle · day 356 of 2026
+### 🧩 Puzzle · day 357 of 2026
 
-> `QSBzaGFkb3cga25vd3MgdGhlIGhvdXIgYmV0dGVyIHRoYW4gYSBjYXB0aW9uIGRvZXMu`
+> `U2VwYXJhdGUgd2hhdCBpcyBjb25maXJtZWQsIGFzc2Vzc2VkLCBhbmQgdW5rbm93bi4=`
 
 <sub>Base64 · not a cipher: decode it · the answer is one click down</sub>
 
 <details>
 <summary>Reveal today's line</summary>
 
-**A shadow knows the hour better than a caption does.**
+**Separate what is confirmed, assessed, and unknown.**
 
 </details>
 
-<sub>Currently: testing how fast a claim travels before it is checked, writing up worked geolocation examples from first clue to final fix, learning TypeScript by breaking my own dashboards</sub>
+<sub>Currently: comparing archive snapshots of pages that quietly changed, tidying a verification checklist so it survives contact with a deadline, reading up on disinformation case studies</sub>
 
 <sub>2026 progress ███████████████████░ 98% · next puzzle at 07:47 IST</sub>
 <!-- LIVE:END -->
