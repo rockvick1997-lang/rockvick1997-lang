@@ -22,20 +22,20 @@
 </p>
 
 <!-- LIVE:START -->
-### 🧩 Puzzle · day 357 of 2026
+### 🧩 Puzzle · day 356 of 2026
 
-> `U2VwYXJhdGUgd2hhdCBpcyBjb25maXJtZWQsIGFzc2Vzc2VkLCBhbmQgdW5rbm93bi4=`
+> `QSBzaGFkb3cga25vd3MgdGhlIGhvdXIgYmV0dGVyIHRoYW4gYSBjYXB0aW9uIGRvZXMu`
 
 <sub>Base64 · not a cipher: decode it · the answer is one click down</sub>
 
 <details>
 <summary>Reveal today's line</summary>
 
-**Separate what is confirmed, assessed, and unknown.**
+**A shadow knows the hour better than a caption does.**
 
 </details>
 
-<sub>Currently: comparing archive snapshots of pages that quietly changed, tidying a verification checklist so it survives contact with a deadline, reading up on disinformation case studies</sub>
+<sub>Currently: testing how fast a claim travels before it is checked, writing up worked geolocation examples from first clue to final fix, learning TypeScript by breaking my own dashboards</sub>
 
 <sub>2026 progress ███████████████████░ 98% · next puzzle at 07:47 IST</sub>
 <!-- LIVE:END -->
@@ -70,7 +70,8 @@ Every finding separates **what is confirmed**, **what is assessed**, and **what 
 </p>
 
 <p align="center">
-  <img width="98%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=rockvick1997-lang&theme=radical" alt="Contribution activity">
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=rockvick1997-lang&theme=radical&utcOffset=5.5" alt="Commits by hour of day">
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=rockvick1997-lang&theme=radical" alt="Repositories per language">
 </p>
 
 <p align="center">
