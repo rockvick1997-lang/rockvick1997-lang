@@ -1,0 +1,40 @@
+name: Refresh live block
+
+on:
+  schedule:
+    - cron: "17 2 * * *"   # 02:17 UTC = 07:47 IST
+  workflow_dispatch:
+  push:
+    branches: [main]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: live-readme
+  cancel-in-progress: true
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Rewrite the live block
+        run: python3 scripts/live_readme.py README.md
+
+      - name: Commit when the day changed
+        run: |
+          if git diff --quiet -- README.md; then
+            echo "same day, nothing to commit"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md
+          git commit -m "chore: refresh the live block"
+          git push

@@ -1,16 +1,44 @@
 <p align="center">
-  <img src="./banner.svg" alt="Vikas Rawat, OSINT and Geopolitical Analyst" width="100%">
+  <img src="./assets/banner.svg" alt="Vikas Rawat — OSINT, geolocation and verification" width="100%">
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Focus-Threat_Intelligence-0e1a1f?style=flat-square&labelColor=6fa79b" alt="Focus: Threat Intelligence">
-  <img src="https://img.shields.io/badge/Region-South_Asia-0e1a1f?style=flat-square&labelColor=6fa79b" alt="Region: South Asia">
-  <img src="https://img.shields.io/badge/Sources-Public_only-0e1a1f?style=flat-square&labelColor=6fa79b" alt="Sources: public only">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=24&pause=900&color=22D3EE&center=true&vCenter=true&width=920&lines=OSINT+researcher%3A+geolocation%2C+verification%2C+disinformation;Turning+open+sources+into+evidence+you+can+check;Python+%C2%B7+TypeScript+%C2%B7+SQL+%C2%B7+Git;Finding+the+signal+in+the+noise">
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=24&pause=900&color=6D28D9&center=true&vCenter=true&width=920&lines=OSINT+researcher%3A+geolocation%2C+verification%2C+disinformation;Turning+open+sources+into+evidence+you+can+check;Python+%C2%B7+TypeScript+%C2%B7+SQL+%C2%B7+Git;Finding+the+signal+in+the+noise" alt="OSINT researcher: geolocation, verification, disinformation">
+  </picture>
 </p>
 
-<h3 align="center">Finding the signal in the noise: carefully, ethically, and with evidence.</h3>
+<p align="center">
+  <img src="https://img.shields.io/badge/FOCUS-Verification-7C3AED?style=for-the-badge&labelColor=0D1117" alt="Focus: verification">
+  <img src="https://img.shields.io/badge/SOURCES-Public%20only-F472B6?style=for-the-badge&labelColor=0D1117" alt="Sources: public only">
+  <img src="https://img.shields.io/badge/METHOD-Evidence%20first-22D3EE?style=for-the-badge&labelColor=0D1117" alt="Method: evidence first">
+</p>
 
-I use publicly available information to understand digital footprints, investigate online activity, and verify claims about geopolitical events. I share my notes and workflows so that others can check the reasoning, not just the conclusion.
+<p align="center">
+  I use publicly available information to understand digital footprints, investigate online activity,<br>
+  and verify claims about geopolitical events. I share my notes and workflows so that others can check<br>
+  the reasoning, not just the conclusion.
+</p>
+
+<!-- LIVE:START -->
+### 🧩 Puzzle · day 357 of 2026
+
+> `U2VwYXJhdGUgd2hhdCBpcyBjb25maXJtZWQsIGFzc2Vzc2VkLCBhbmQgdW5rbm93bi4=`
+
+<sub>Base64 · not a cipher: decode it · the answer is one click down</sub>
+
+<details>
+<summary>Reveal today's line</summary>
+
+**Separate what is confirmed, assessed, and unknown.**
+
+</details>
+
+<sub>Currently: comparing archive snapshots of pages that quietly changed, tidying a verification checklist so it survives contact with a deadline, reading up on disinformation case studies</sub>
+
+<sub>2026 progress ███████████████████░ 98% · next puzzle at 07:47 IST</sub>
+<!-- LIVE:END -->
 
 ## What I work on
 
@@ -30,6 +58,29 @@ flowchart LR
 
 Every finding separates **what is confirmed**, **what is assessed**, and **what remains unknown**.
 
+## The board, live
+
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=rockvick1997-lang&show_icons=true&hide_rank=true&hide=issues&include_all_commits=true&title_color=22D3EE&icon_color=F472B6&text_color=C9D1F0&bg_color=0D1117&border_color=7C3AED&border_radius=12" alt="GitHub stats">
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rockvick1997-lang&layout=compact&langs_count=8&title_color=22D3EE&text_color=C9D1F0&bg_color=0D1117&border_color=7C3AED&border_radius=12" alt="Top languages">
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=rockvick1997-lang&hide_border=true&border_radius=12&background=0D1117&stroke=7C3AED&ring=F472B6&fire=22D3EE&currStreakLabel=22D3EE&sideLabels=C9D1F0&dates=8B93B5&currStreakNum=FFFFFF&sideNums=FFFFFF" alt="Commit streak">
+</p>
+
+<p align="center">
+  <img width="98%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=rockvick1997-lang&theme=radical" alt="Contribution activity">
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rockvick1997-lang/rockvick1997-lang/output/github-contribution-grid-snake-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/rockvick1997-lang/rockvick1997-lang/output/github-contribution-grid-snake.svg">
+    <img width="98%" alt="A snake eating the contribution graph" src="https://raw.githubusercontent.com/rockvick1997-lang/rockvick1997-lang/output/github-contribution-grid-snake.svg">
+  </picture>
+</p>
+
 ## Projects
 
 | Project | What it does | Status |
@@ -40,29 +91,26 @@ Every finding separates **what is confirmed**, **what is assessed**, and **what 
 
 ## Toolkit
 
-Tools I use or am learning.
-
 **Imagery:** Google Earth Pro, Sentinel Hub, SunCalc<br>
 **Verification:** InVID-WeVerify, TinEye, Google Lens, ExifTool<br>
 **Web research:** Wayback Machine, WHOIS, urlscan.io<br>
 **Event data:** ACLED, GDELT, Liveuamap<br>
-**Code:** Python, SQL, Git
+**Code:** Python, SQL, Git, TypeScript
 
-## Now
-
-- **Researching** how misleading narratives spread during regional security events
-- **Building** a repeatable workflow for archiving and verifying open-source evidence
-- **Studying** Master of Computer Applications (MCA), IGNOU
+<p>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript">
+  <img src="https://img.shields.io/badge/SQL-7C3AED?style=flat-square&logo=postgresql&logoColor=white" alt="SQL">
+  <img src="https://img.shields.io/badge/Git-F472B6?style=flat-square&logo=git&logoColor=white" alt="Git">
+  <img src="https://img.shields.io/badge/Linux-22D3EE?style=flat-square&logo=linux&logoColor=0D1117" alt="Linux">
+</p>
 
 ## Connect
 
 Questions, corrections, or collaboration ideas? Open an issue on any of my repositories.
 
-<!-- Add your real links, then delete this line and the arrow line below.
-[LinkedIn](https://www.linkedin.com/in/YOUR-USERNAME) · [Email](mailto:YOUR-EMAIL)
--->
-
 ---
 
-<sub>Research shared here is intended for lawful, ethical, and responsible use. Verify findings independently and read them in context.</sub>
-
+<p align="center">
+  <sub>Research shared here is intended for lawful, ethical, and responsible use. Verify findings independently and read them in context.</sub>
+</p>
