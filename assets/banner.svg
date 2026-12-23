@@ -60,9 +60,9 @@
     </g>
     <text x="72" y="150" font-family="Segoe UI,Roboto,Helvetica,Arial,sans-serif" font-size="62" font-weight="700" letter-spacing="1.5" fill="url(#title)">VIKAS RAWAT</text>
     <text x="74" y="192" font-family="Segoe UI,Roboto,Helvetica,Arial,sans-serif" font-size="19" letter-spacing="4.5" fill="#C9D1F0">OSINT · GEOLOCATION · VERIFICATION</text>
-    <g font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="15" fill="#22D3EE">
-      <text x="74" y="252">&gt; status: tracing the signal</text>
-      <rect class="caret" x="330" y="240" width="9" height="16" fill="#F472B6"/>
+    <g font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="16" fill="#22D3EE">
+      <text x="74" y="252" textLength="269" lengthAdjust="spacingAndGlyphs">&gt; status: tracing the signal</text>
+      <rect class="caret" x="347" y="240" width="9" height="17" fill="#F472B6"/>
     </g>
   </g>
 </svg>

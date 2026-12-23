@@ -4,8 +4,8 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=24&pause=900&color=22D3EE&center=true&vCenter=true&width=920&lines=OSINT+researcher%3A+geolocation%2C+verification%2C+disinformation;Turning+open+sources+into+evidence+you+can+check;Python+%C2%B7+TypeScript+%C2%B7+SQL+%C2%B7+Git;Finding+the+signal+in+the+noise">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=24&pause=900&color=6D28D9&center=true&vCenter=true&width=920&lines=OSINT+researcher%3A+geolocation%2C+verification%2C+disinformation;Turning+open+sources+into+evidence+you+can+check;Python+%C2%B7+TypeScript+%C2%B7+SQL+%C2%B7+Git;Finding+the+signal+in+the+noise" alt="OSINT researcher: geolocation, verification, disinformation">
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=900&color=22D3EE&center=true&vCenter=true&width=740&height=44&lines=OSINT+researcher%3A+geolocation+and+verification;Open+sources%2C+checked+twice;Python+%C2%B7+TypeScript+%C2%B7+SQL+%C2%B7+Git;Finding+the+signal+in+the+noise">
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=900&color=6D28D9&center=true&vCenter=true&width=740&height=44&lines=OSINT+researcher%3A+geolocation+and+verification;Open+sources%2C+checked+twice;Python+%C2%B7+TypeScript+%C2%B7+SQL+%C2%B7+Git;Finding+the+signal+in+the+noise" alt="OSINT researcher: geolocation, verification, disinformation">
   </picture>
 </p>
 
