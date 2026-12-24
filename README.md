@@ -22,16 +22,16 @@
 </p>
 
 <!-- LIVE:START -->
-### 🧩 Puzzle · day 357 of 2026
+### 🧩 Puzzle · day 358 of 2026
 
-> `U2VwYXJhdGUgd2hhdCBpcyBjb25maXJtZWQsIGFzc2Vzc2VkLCBhbmQgdW5rbm93bi4=`
+> `.yletilop seil atadateM`
 
-<sub>Base64 · not a cipher: decode it · the answer is one click down</sub>
+<sub>Reversed · read it backwards · the answer is one click down</sub>
 
 <details>
 <summary>Reveal today's line</summary>
 
-**Separate what is confirmed, assessed, and unknown.**
+**Metadata lies politely.**
 
 </details>
 
