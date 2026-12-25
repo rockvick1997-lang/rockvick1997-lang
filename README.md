@@ -22,16 +22,16 @@
 </p>
 
 <!-- LIVE:START -->
-### 🧩 Puzzle · day 358 of 2026
+### 🧩 Puzzle · day 359 of 2026
 
-> `.yletilop seil atadateM`
+> `.noisulcnoc eht tsuj ton ,gninosaer eht wohS`
 
 <sub>Reversed · read it backwards · the answer is one click down</sub>
 
 <details>
 <summary>Reveal today's line</summary>
 
-**Metadata lies politely.**
+**Show the reasoning, not just the conclusion.**
 
 </details>
 
