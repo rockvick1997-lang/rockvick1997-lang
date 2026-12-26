@@ -38,22 +38,22 @@ An interactive greeting: wipe a frosted window, meet a talking Santa, light the 
 The puzzle below is rewritten every morning by a Python script on GitHub Actions.
 
 <!-- LIVE:START -->
-### 🧩 Puzzle · day 359 of 2026
+### 🧩 Puzzle · day 360 of 2026
 
-> `.noisulcnoc eht tsuj ton ,gninosaer eht wohS`
+> `N cvkry vf n jvgarff jvgu n onq zrzbel.`
 
-<sub>Reversed · read it backwards · the answer is one click down</sub>
+<sub>ROT13 · every letter moved 13 places down the alphabet · the answer is one click down</sub>
 
 <details>
 <summary>Reveal today's line</summary>
 
-**Show the reasoning, not just the conclusion.**
+**A pixel is a witness with a bad memory.**
 
 </details>
 
-<sub>Currently: comparing archive snapshots of pages that quietly changed, tidying a verification checklist so it survives contact with a deadline, reading up on disinformation case studies</sub>
+<sub>Currently: researching how misleading narratives spread during regional security events, building a repeatable workflow for archiving and verifying open-source evidence, working through the MCA at IGNOU</sub>
 
-<sub>2026 progress ███████████████████░ 98% · next puzzle at 07:47 IST</sub>
+<sub>2026 progress ███████████████████░ 99% · next puzzle at 07:47 IST</sub>
 <!-- LIVE:END -->
 
 ## What I work on
