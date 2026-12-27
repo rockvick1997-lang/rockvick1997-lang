@@ -38,16 +38,16 @@ An interactive greeting: wipe a frosted window, meet a talking Santa, light the 
 The puzzle below is rewritten every morning by a Python script on GitHub Actions.
 
 <!-- LIVE:START -->
-### 🧩 Puzzle · day 360 of 2026
+### 🧩 Puzzle · day 361 of 2026
 
-> `N cvkry vf n jvgarff jvgu n onq zrzbel.`
+> `Ernq gur cevznel fbhepr be fnl lbh qvq abg.`
 
 <sub>ROT13 · every letter moved 13 places down the alphabet · the answer is one click down</sub>
 
 <details>
 <summary>Reveal today's line</summary>
 
-**A pixel is a witness with a bad memory.**
+**Read the primary source or say you did not.**
 
 </details>
 
