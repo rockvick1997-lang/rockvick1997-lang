@@ -33,6 +33,16 @@ An interactive greeting: wipe a frosted window, meet a talking Santa, light the 
 - **Real-time detail:** the scene follows the viewer's own clock and the current moon phase
 - **Android:** the same page packaged as an offline app that asks for no permissions
 
+### [Your 2027, from the stars](https://github.com/rockvick1997-lang/HAPPY-NEW-YEAR-2027)
+
+An interactive New Year greeting: light a lamp, meet a talking AI Baba, and open a 2027 reading worked out from your birth sky. For fun and reflection. AI-assisted. [Try it live](https://rockvick1997-lang.github.io/HAPPY-NEW-YEAR-2027/)
+
+- **Astronomy in the browser:** positions of nine grahas for any birth moment, in the sidereal zodiac with the Lahiri ayanamsa
+- **Transit engine:** scores each month of 2027 and finds dated periods in the past from the movements of Saturn, Jupiter and Rahu
+- **Graphics and sound:** an SVG and Canvas observatory, a zodiac wheel that turns by touch, and a tanpura, santoor and bells synthesised with the Web Audio API
+- **Privacy:** names and birth details never leave the visitor's device
+- **Sharing:** links with a friend's name, and a reading that saves as a picture
+
 ### This profile
 
 The puzzle below is rewritten every morning by a Python script on GitHub Actions.
