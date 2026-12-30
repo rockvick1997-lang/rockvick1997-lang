@@ -38,22 +38,22 @@ An interactive greeting: wipe a frosted window, meet a talking Santa, light the 
 The puzzle below is rewritten every morning by a Python script on GitHub Actions.
 
 <!-- LIVE:START -->
-### 🧩 Puzzle · day 363 of 2026
+### 🧩 Puzzle · day 364 of 2026
 
-> `Gsv nzk rh mlg gsv tilfmw, zmw gsv xzkgrlm rh mlg gsv kozxv.`
+> `Hizlujl vm lcpklujl pz uva lcpklujl vm hizlujl.`
 
-<sub>Atbash · the alphabet mirrored: A becomes Z · the answer is one click down</sub>
+<sub>Caesar +7 · every letter shifted seven places forward · the answer is one click down</sub>
 
 <details>
 <summary>Reveal today's line</summary>
 
-**The map is not the ground, and the caption is not the place.**
+**Absence of evidence is not evidence of absence.**
 
 </details>
 
 <sub>Currently: reading primary sources before the threads do, sharpening a geolocation workflow: terrain, shadows, then landmarks, practising SQL on messy event data</sub>
 
-<sub>2026 progress ███████████████████░ 99% · next puzzle at 07:47 IST</sub>
+<sub>2026 progress ███████████████████░ 100% · next puzzle at 07:47 IST</sub>
 <!-- LIVE:END -->
 
 ## What I work on
