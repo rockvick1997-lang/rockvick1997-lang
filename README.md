@@ -48,22 +48,22 @@ An interactive New Year greeting: light a lamp, meet a talking AI Baba, and open
 The puzzle below is rewritten every morning by a Python script on GitHub Actions.
 
 <!-- LIVE:START -->
-### 🧩 Puzzle · day 364 of 2026
+### 🧩 Puzzle · day 365 of 2026
 
-> `Hizlujl vm lcpklujl pz uva lcpklujl vm hizlujl.`
+> `Clypmf, aolu aybza. Ulcly aol vaoly dhf yvbuk.`
 
 <sub>Caesar +7 · every letter shifted seven places forward · the answer is one click down</sub>
 
 <details>
 <summary>Reveal today's line</summary>
 
-**Absence of evidence is not evidence of absence.**
+**Verify, then trust. Never the other way round.**
 
 </details>
 
 <sub>Currently: reading primary sources before the threads do, sharpening a geolocation workflow: terrain, shadows, then landmarks, practising SQL on messy event data</sub>
 
-<sub>2026 progress ███████████████████░ 100% · next puzzle at 07:47 IST</sub>
+<sub>2026 progress ████████████████████ 100% · next puzzle at 07:47 IST</sub>
 <!-- LIVE:END -->
 
 ## What I work on
