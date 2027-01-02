@@ -48,22 +48,22 @@ An interactive New Year greeting: light a lamp, meet a talking AI Baba, and open
 The puzzle below is rewritten every morning by a Python script on GitHub Actions.
 
 <!-- LIVE:START -->
-### 🧩 Puzzle · day 1 of 2027
+### 🧩 Puzzle · day 2 of 2027
 
-> `Irevsl, gura gehfg. Arire gur bgure jnl ebhaq.`
+> `Vevib rnztv rh z xozrn fmgro rg rh tvlolxzgvw.`
 
-<sub>ROT13 · every letter moved 13 places down the alphabet · the answer is one click down</sub>
+<sub>Atbash · the alphabet mirrored: A becomes Z · the answer is one click down</sub>
 
 <details>
 <summary>Reveal today's line</summary>
 
-**Verify, then trust. Never the other way round.**
+**Every image is a claim until it is geolocated.**
 
 </details>
 
 <sub>Currently: researching how misleading narratives spread during regional security events, building a repeatable workflow for archiving and verifying open-source evidence, working through the MCA at IGNOU</sub>
 
-<sub>2027 progress ░░░░░░░░░░░░░░░░░░░░ 0% · next puzzle at 07:47 IST</sub>
+<sub>2027 progress ░░░░░░░░░░░░░░░░░░░░ 1% · next puzzle at 07:47 IST</sub>
 <!-- LIVE:END -->
 
 ## What I work on
